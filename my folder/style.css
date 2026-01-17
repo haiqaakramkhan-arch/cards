@@ -1,0 +1,25 @@
+ul{
+    list-style-type:decimal;
+    list-style-type:square;
+    list-style-type:circle;
+    list-style-type:lower-alpha;
+    list-style-type:upper-alpha;
+    list-style-type:lower-roman;
+    list-style-type:upper-roman;
+     list-style-image:url('./flower.png');
+
+}
+ .maindiv{
+    border:3px solid blue;
+    outline: 2px solid red;
+    padding:10px;
+    display: flex;
+    gap:30px;
+    justify-content: center;
+    
+ }
+ .subdiv{
+    background-color: aqua;
+    padding:30px;
+ }
+  
